@@ -1,0 +1,51 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #0f172a;
+color: #e5e7eb;
+}
+
+
+.header {
+display: flex;
+justify-content: space-between;
+padding: 16px 24px;
+background: #020617;
+}
+
+
+.header a {
+color: #38bdf8;
+margin-left: 16px;
+text-decoration: none;
+}
+
+.container {
+padding: 24px;
+}
+
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 16px;
+}
+
+
+.card {
+background: #020617;
+padding: 16px;
+border-radius: 8px;
+}
+.card a {
+display: inline-block;
+margin-top: 12px;
+color: #22c55e;
+}
+
+
+.footer {
+text-align: center;
+padding: 16px;
+background: #020617;
+}
